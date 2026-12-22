@@ -1,0 +1,421 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Madhumitha S - Frontend Developer Portfolio">
+    <title>Madhumitha S | Frontend Developer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <canvas id="particle-trail" aria-hidden="true"></canvas>
+
+    <!-- Navbar -->
+    <header class="header">
+        <a href="#home" class="logo">Madhumitha<span>.</span></a>
+
+        <nav class="navbar" id="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#projects">Projects</a>
+            <a href="#certificates">Certificates</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="menu-icon" id="menu-icon">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+
+        <div class="home-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hi, I'm <span>Madhumitha S</span></h1>
+
+            <h2>I'm a <span class="typing-text"></span></h2>
+
+            <p>
+                A passionate Frontend Developer who loves creating
+                beautiful, responsive and user-friendly web experiences
+                using modern web technologies.
+            </p>
+
+            <div class="home-buttons">
+                <a href="#projects" class="btn">Explore My Work</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+
+            <div class="social-icons">
+                <a href="https://github.com/Dev-Madhumitha" target="_blank" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/madhumitha/" target="_blank" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+
+                <a href="mailto:YOUR_EMAIL@gmail.com" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="home-image">
+            <div class="image-glow"></div>
+            <img src="profile.jpg" alt="Madhumitha professional profile photo">
+            <div class="floating-card">
+                <i class="fas fa-code"></i>
+                <span>Frontend Developer</span>
+            </div>
+        </div>
+
+        <a href="#about" class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+
+        <div class="section-heading">
+            <p>GET TO KNOW ME</p>
+            <h2>About <span>Me</span></h2>
+        </div>
+
+        <div class="about-container">
+
+            <div class="about-image">
+                <img src="about.jpg" alt="Madhumitha">
+            </div>
+
+            <div class="about-content">
+                <h3>Passionate Frontend Developer</h3>
+
+                <p>
+                    I'm Madhumitha S, a Computer Science graduate-in-progress
+                    with a strong interest in frontend web development.
+                    I enjoy transforming ideas into attractive and responsive
+                    websites using HTML, CSS and JavaScript.
+                </p>
+
+                <p>
+                    I am continuously improving my technical skills and
+                    exploring modern frontend technologies. My goal is to
+                    build meaningful digital experiences and grow as a
+                    professional Frontend Developer.
+                </p>
+
+                <div class="about-details">
+                    <div>
+                        <span>Name:</span>
+                        <p>Madhumitha S</p>
+                    </div>
+
+                    <div>
+                        <span>Degree:</span>
+                        <p>B.Sc Computer Science</p>
+                    </div>
+
+                    <div>
+                        <span>Role:</span>
+                        <p>Frontend Developer</p>
+                    </div>
+
+                    <div>
+                        <span>Location:</span>
+                        <p>Tamil Nadu, India</p>
+                    </div>
+                </div>
+
+                <a href="#contact" class="btn">Let's Connect</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills">
+
+        <div class="section-heading">
+            <p>MY TECHNICAL EXPERTISE</p>
+            <h2>My <span>Skills</span></h2>
+        </div>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <i class="fab fa-html5 html-icon"></i>
+                <h3>HTML5</h3>
+                <p>Web Structure</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-css3-alt css-icon"></i>
+                <h3>CSS3</h3>
+                <p>Styling & Layout</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-js js-icon"></i>
+                <h3>JavaScript</h3>
+                <p>Interactive Websites</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-react react-icon"></i>
+                <h3>React.js</h3>
+                <p>Frontend Library</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-bootstrap bootstrap-icon"></i>
+                <h3>Bootstrap</h3>
+                <p>Responsive Framework</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-mobile-screen-button"></i>
+                <h3>Responsive Design</h3>
+                <p>Mobile Friendly Layouts</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-git-alt git-icon"></i>
+                <h3>Git</h3>
+                <p>Version Control</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-github github-icon"></i>
+                <h3>GitHub</h3>
+                <p>Code Hosting</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education section" id="education">
+
+        <div class="section-heading">
+            <p>MY ACADEMIC BACKGROUND</p>
+            <h2>My <span>Education</span></h2>
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="year">2024 - 2027</span>
+                    <h3>B.Sc Computer Science</h3>
+                    <h4>Government Arts College (Autonomous), Kumbakonam</h4>
+                    <p>CGPA: 9.02 | Weighted Average: 85.73%</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="year">2022 - 2024</span>
+                    <h3>Higher Secondary Certificate (HSC)</h3>
+                    <h4>Government Girls Higher Secondary School, Kuttalam</h4>
+                    <p>Percentage: 92%</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="year">2020 - 2022</span>
+                    <h3>Secondary School Leaving Certificate (SSLC)</h3>
+                    <h4>Government Girls Higher Secondary School, Kuttalam</h4>
+                    <p>Percentage: 91%</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section" id="projects">
+
+        <div class="section-heading">
+            <p>MY RECENT WORK</p>
+            <h2>My <span>Projects</span></h2>
+        </div>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <div class="project-icon">
+                    <i class="fas fa-cloud-sun"></i>
+                </div>
+                <div class="project-content">
+                    <h3>Weather App</h3>
+                    <p>
+                        A weather application that displays weather
+                        information based on the searched city.
+                    </p>
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">
+                    <i class="fas fa-gamepad"></i>
+                </div>
+                <div class="project-content">
+                    <h3>Interactive Snake Game</h3>
+                    <p>
+                        An interactive browser-based snake game
+                        developed with dynamic gameplay functionality.
+                    </p>
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">
+                    <i class="fas fa-atom"></i>
+                </div>
+                <div class="project-content">
+                    <h3>Modern Periodic Table</h3>
+                    <p>
+                        An interactive periodic table website
+                        designed to explore chemical elements.
+                    </p>
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section class="certificates section" id="certificates">
+
+        <div class="section-heading">
+            <p>MY ACHIEVEMENTS</p>
+            <h2>My <span>Certificates</span></h2>
+        </div>
+
+        <div class="certificates-container">
+
+            <div class="certificate-card">
+                <img src="certificate1.jpg" alt="Certificate 1">
+                <div class="certificate-overlay">
+                    <i class="fas fa-certificate"></i>
+                    <h3>Industrial Visit Participation</h3>
+                    <p>Certificate of participation for the industrial visit at ASKAN Technologies, Puducherry, on 16 December 2026.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+
+        <div class="section-heading">
+            <p>LET'S WORK TOGETHER</p>
+            <h2>Contact <span>Me</span></h2>
+        </div>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+                <h3>Let's Connect!</h3>
+                <p>
+                    Have a project idea or an opportunity?
+                    Feel free to reach out. I'd love to connect with you.
+                </p>
+
+                <a class="contact-item" href="mailto:madhuabiaks2006@gmail.com" aria-label="Email Madhumitha S">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>madhuabiaks2006@gmail.com</p>
+                    </div>
+                </a>
+
+                <a class="contact-item" href="https://github.com/Dev-Madhumitha" target="_blank" rel="noopener noreferrer" aria-label="Visit Madhumitha's GitHub profile">
+                    <i class="fab fa-github"></i>
+                    <div>
+                        <h4>GitHub</h4>
+                        <p>Dev-Madhumitha</p>
+                    </div>
+                </a>
+
+                <a class="contact-item" href="https://www.linkedin.com/in/madhumitha/" target="_blank" rel="noopener noreferrer" aria-label="Visit Madhumitha's LinkedIn profile">
+                    <i class="fab fa-linkedin-in"></i>
+                    <div>
+                        <h4>LinkedIn</h4>
+                        <p>madhumitha</p>
+                    </div>
+                </a>
+            </div>
+
+            <form class="contact-form" id="contact-form">
+
+                <input type="text" id="name" placeholder="Your Name" required>
+
+                <input type="email" id="email" placeholder="Your Email" required>
+
+                <input type="text" id="subject" placeholder="Subject" required>
+
+                <textarea id="message" rows="6"
+                placeholder="Your Message" required></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message <i class="fas fa-paper-plane"></i>
+                </button>
+
+            </form>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Designed & Developed by <span>Madhumitha S</span></p>
+        <p>© <span id="year"></span> All Rights Reserved.</p>
+
+        <a href="#home" class="back-to-top">
+            <i class="fas fa-arrow-up"></i>
+        </a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
